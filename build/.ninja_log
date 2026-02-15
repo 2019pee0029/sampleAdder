@@ -1,0 +1,4 @@
+# ninja log v7
+30	5774	7928585785924868	CMakeFiles/tb_adder.dir/src/adder.cpp.obj	1447ecf3851fa006
+26	6212	7928585785884557	CMakeFiles/tb_adder.dir/testbench/tb_adder.cpp.obj	939aafd98b0e0f57
+6213	6579	7928585847702206	tb_adder.exe	b43e18dcab49195b

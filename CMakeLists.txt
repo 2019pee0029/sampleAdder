@@ -1,0 +1,31 @@
+cmake_minimum_required(VERSION 3.10)
+
+# Set the project name
+project(SystemC_HLS_Project)
+
+# Set SYSTEMC_HOME path as per local installation
+set(SYSTEMC_HOME "C:/msys64/usr/local/systemc")
+set(ENV{SYSTEMC_HOME} ${SYSTEMC_HOME})
+
+# Include directories
+include_directories(include ${SYSTEMC_HOME}/include)
+
+# Define SystemC libraries
+set(SYSTEMC_LIBRARIES ${SYSTEMC_HOME}/lib/libsystemc.a)
+
+# Source files
+set(SOURCES
+    src/adder.cpp
+)
+
+# Testbench files
+set(TESTBENCH
+    testbench/tb_adder.cpp
+    src/adder.cpp
+)
+
+# Create the testbench executable (the main target)
+add_executable(tb_adder ${TESTBENCH})
+
+# Link the SystemC library for the testbench
+target_link_libraries(tb_adder ${SYSTEMC_LIBRARIES})
