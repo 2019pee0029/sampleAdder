@@ -7,9 +7,9 @@
 
 SC_MODULE(local_Adder) {
     // Ports
-    sc_in<int> a;          // Input port for first operand
-    sc_in<int> b;          // Input port for second operand
-    sc_out<int> sum;       // Output port for the sum
+    sc_in<sc_int<4>> a;          // Input port for first operand (4-bit signed)
+    sc_in<sc_int<4>> b;          // Input port for second operand (4-bit signed)
+    sc_out<sc_int<4>> sum;       // Output port for the sum (4-bit signed)
 
     // Method declaration
     void compute_sum();
