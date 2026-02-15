@@ -9,11 +9,11 @@ mkdir -p build
 # Navigate to the build directory
 cd build
 
-# Run CMake to configure the project
-cmake ..
+# Run CMake to configure the project with Unix Makefiles generator
+cmake -G "Unix Makefiles" ..
 
 # Build the project
 make
 
 # Execute the simulation
-./testbench/tb_adder
+./tb_adder

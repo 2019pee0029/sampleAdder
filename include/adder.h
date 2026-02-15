@@ -11,15 +11,13 @@ SC_MODULE(local_Adder) {
     sc_in<int> b;          // Input port for second operand
     sc_out<int> sum;       // Output port for the sum
 
+    // Method declaration
+    void compute_sum();
+
     // Constructor
     SC_CTOR(local_Adder) {
         SC_METHOD(compute_sum);
         sensitive << a << b; // Trigger on changes to a or b
-    }
-
-    // Method to compute the sum
-    void compute_sum() {
-        sum.write(a.read() + b.read());
     }
 };
 
