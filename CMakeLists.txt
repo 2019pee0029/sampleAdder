@@ -24,8 +24,19 @@ set(TESTBENCH
     src/adder.cpp
 )
 
+# Parametrized adder testbench files (template-based, header-only)
+set(TESTBENCH_PARAMETRIZED
+    testbench/tb_parametrized_adder.cpp
+)
+
 # Create the testbench executable (the main target)
 add_executable(tb_adder ${TESTBENCH})
 
 # Link the SystemC library for the testbench
 target_link_libraries(tb_adder ${SYSTEMC_LIBRARIES})
+
+# Create the parametrized adder testbench executable
+add_executable(tb_parametrized_adder ${TESTBENCH_PARAMETRIZED})
+
+# Link the SystemC library for the parametrized testbench
+target_link_libraries(tb_parametrized_adder ${SYSTEMC_LIBRARIES})
