@@ -1,19 +1,22 @@
 #!/bin/bash
 
 # Navigate to the project directory
-cd "$(dirname "$0")/.."
+PROJECT_DIR="$(dirname "$0")/.."
+cd "$PROJECT_DIR"
 
-# Create build directory if it doesn't exist
+# Remove and recreate build directory for clean build
+rm -rf build
 mkdir -p build
 
-# Navigate to the build directory
-cd build
-
-# Run CMake to configure the project with Unix Makefiles generator
-cmake -G "Unix Makefiles" ..
-
-# Build the project
-make
+# Configure and build using modern CMake syntax
+cmake -S . -B build
+cmake --build build
 
 # Execute the simulation
-./tb_adder
+./build/tb_adder
+
+# Alternatively, if you want to use the old method:
+# cd build
+# cmake -G "Unix Makefiles" ..
+# make
+# ./tb_adder
