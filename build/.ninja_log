@@ -1,6 +1,8 @@
 # ninja log v7
-18	1921	7977089399785669	CMakeFiles/tb_adder.dir/src/adder.cpp.obj	1447ecf3851fa006
-14	2368	7977089399785669	CMakeFiles/tb_adder.dir/testbench/tb_adder.cpp.obj	939aafd98b0e0f57
-2368	2780	7977089423402846	tb_adder.exe	b43e18dcab49195b
-22	3459	7977089399785669	CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.obj	47651aac24289108
-3459	3732	7977089434314835	tb_parametrized_adder.exe	75897cfb1274e142
+25	3039	8013025622985072	CMakeFiles/tb_adder.dir/src/adder.cpp.obj	1447ecf3851fa006
+18	3737	8013025622919197	CMakeFiles/tb_adder.dir/testbench/tb_adder.cpp.obj	939aafd98b0e0f57
+3738	4176	8013025660045060	bin/tb_adder.exe	1c01b54299126d61
+39	4358	8013025623148724	CMakeFiles/tb_phase1_enhanced.dir/testbench/tb_phase1_enhanced.cpp.obj	1b5014d01e6001ea
+4359	4680	8013025666258343	bin/tb_phase1_enhanced.exe	9b7424334ba87915
+31	4792	8013025623048919	CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.obj	47651aac24289108
+4793	5101	8013025670672122	bin/tb_parametrized_adder.exe	23af7f0aedf62f18

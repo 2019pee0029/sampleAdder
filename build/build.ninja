@@ -50,7 +50,7 @@ build CMakeFiles/tb_adder.dir/testbench/tb_adder.cpp.obj: CXX_COMPILER__tb_adder
   OBJECT_DIR = CMakeFiles\tb_adder.dir
   OBJECT_FILE_DIR = CMakeFiles\tb_adder.dir\testbench
   TARGET_COMPILE_PDB = CMakeFiles\tb_adder.dir\
-  TARGET_PDB = tb_adder.pdb
+  TARGET_PDB = bin\tb_adder.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\tb_adder.dir
 
 build CMakeFiles/tb_adder.dir/src/adder.cpp.obj: CXX_COMPILER__tb_adder_unscanned_ C$:/msys64/home/AIJAZ/sampleAdder/src/adder.cpp || cmake_object_order_depends_target_tb_adder
@@ -59,7 +59,7 @@ build CMakeFiles/tb_adder.dir/src/adder.cpp.obj: CXX_COMPILER__tb_adder_unscanne
   OBJECT_DIR = CMakeFiles\tb_adder.dir
   OBJECT_FILE_DIR = CMakeFiles\tb_adder.dir\src
   TARGET_COMPILE_PDB = CMakeFiles\tb_adder.dir\
-  TARGET_PDB = tb_adder.pdb
+  TARGET_PDB = bin\tb_adder.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\tb_adder.dir
 
 
@@ -68,17 +68,17 @@ build CMakeFiles/tb_adder.dir/src/adder.cpp.obj: CXX_COMPILER__tb_adder_unscanne
 
 
 #############################################
-# Link the executable tb_adder.exe
+# Link the executable bin\tb_adder.exe
 
-build tb_adder.exe: CXX_EXECUTABLE_LINKER__tb_adder_ CMakeFiles/tb_adder.dir/testbench/tb_adder.cpp.obj CMakeFiles/tb_adder.dir/src/adder.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
+build bin/tb_adder.exe: CXX_EXECUTABLE_LINKER__tb_adder_ CMakeFiles/tb_adder.dir/testbench/tb_adder.cpp.obj CMakeFiles/tb_adder.dir/src/adder.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
   LINK_LIBRARIES = C:/msys64/usr/local/systemc/lib/libsystemc.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\tb_adder.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
   TARGET_COMPILE_PDB = CMakeFiles\tb_adder.dir\
-  TARGET_FILE = tb_adder.exe
+  TARGET_FILE = bin\tb_adder.exe
   TARGET_IMPLIB = libtb_adder.dll.a
-  TARGET_PDB = tb_adder.pdb
+  TARGET_PDB = bin\tb_adder.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\tb_adder.dir
 
 # =============================================================================
@@ -96,7 +96,7 @@ build CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.o
   OBJECT_DIR = CMakeFiles\tb_parametrized_adder.dir
   OBJECT_FILE_DIR = CMakeFiles\tb_parametrized_adder.dir\testbench
   TARGET_COMPILE_PDB = CMakeFiles\tb_parametrized_adder.dir\
-  TARGET_PDB = tb_parametrized_adder.pdb
+  TARGET_PDB = bin\tb_parametrized_adder.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\tb_parametrized_adder.dir
 
 
@@ -105,18 +105,55 @@ build CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.o
 
 
 #############################################
-# Link the executable tb_parametrized_adder.exe
+# Link the executable bin\tb_parametrized_adder.exe
 
-build tb_parametrized_adder.exe: CXX_EXECUTABLE_LINKER__tb_parametrized_adder_ CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
+build bin/tb_parametrized_adder.exe: CXX_EXECUTABLE_LINKER__tb_parametrized_adder_ CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
   LINK_LIBRARIES = C:/msys64/usr/local/systemc/lib/libsystemc.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\tb_parametrized_adder.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
   TARGET_COMPILE_PDB = CMakeFiles\tb_parametrized_adder.dir\
-  TARGET_FILE = tb_parametrized_adder.exe
+  TARGET_FILE = bin\tb_parametrized_adder.exe
   TARGET_IMPLIB = libtb_parametrized_adder.dll.a
-  TARGET_PDB = tb_parametrized_adder.pdb
+  TARGET_PDB = bin\tb_parametrized_adder.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\tb_parametrized_adder.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target tb_phase1_enhanced
+
+
+#############################################
+# Order-only phony target for tb_phase1_enhanced
+
+build cmake_object_order_depends_target_tb_phase1_enhanced: phony || .
+
+build CMakeFiles/tb_phase1_enhanced.dir/testbench/tb_phase1_enhanced.cpp.obj: CXX_COMPILER__tb_phase1_enhanced_unscanned_ C$:/msys64/home/AIJAZ/sampleAdder/testbench/tb_phase1_enhanced.cpp || cmake_object_order_depends_target_tb_phase1_enhanced
+  DEP_FILE = CMakeFiles\tb_phase1_enhanced.dir\testbench\tb_phase1_enhanced.cpp.obj.d
+  INCLUDES = -IC:/msys64/home/AIJAZ/sampleAdder/include -IC:/msys64/usr/local/systemc/include
+  OBJECT_DIR = CMakeFiles\tb_phase1_enhanced.dir
+  OBJECT_FILE_DIR = CMakeFiles\tb_phase1_enhanced.dir\testbench
+  TARGET_COMPILE_PDB = CMakeFiles\tb_phase1_enhanced.dir\
+  TARGET_PDB = bin\tb_phase1_enhanced.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\tb_phase1_enhanced.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target tb_phase1_enhanced
+
+
+#############################################
+# Link the executable bin\tb_phase1_enhanced.exe
+
+build bin/tb_phase1_enhanced.exe: CXX_EXECUTABLE_LINKER__tb_phase1_enhanced_ CMakeFiles/tb_phase1_enhanced.dir/testbench/tb_phase1_enhanced.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
+  LINK_LIBRARIES = C:/msys64/usr/local/systemc/lib/libsystemc.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\tb_phase1_enhanced.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = CMakeFiles\tb_phase1_enhanced.dir\
+  TARGET_FILE = bin\tb_phase1_enhanced.exe
+  TARGET_IMPLIB = libtb_phase1_enhanced.dll.a
+  TARGET_PDB = bin\tb_phase1_enhanced.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\tb_phase1_enhanced.dir
 
 
 #############################################
@@ -144,9 +181,17 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 # =============================================================================
 # Target aliases.
 
-build tb_adder: phony tb_adder.exe
+build tb_adder: phony bin/tb_adder.exe
 
-build tb_parametrized_adder: phony tb_parametrized_adder.exe
+build tb_adder.exe: phony bin/tb_adder.exe
+
+build tb_parametrized_adder: phony bin/tb_parametrized_adder.exe
+
+build tb_parametrized_adder.exe: phony bin/tb_parametrized_adder.exe
+
+build tb_phase1_enhanced: phony bin/tb_phase1_enhanced.exe
+
+build tb_phase1_enhanced.exe: phony bin/tb_phase1_enhanced.exe
 
 # =============================================================================
 # Folder targets.
@@ -156,7 +201,7 @@ build tb_parametrized_adder: phony tb_parametrized_adder.exe
 #############################################
 # Folder: C:/msys64/home/AIJAZ/sampleAdder/build
 
-build all: phony tb_adder.exe tb_parametrized_adder.exe
+build all: phony bin/tb_adder.exe bin/tb_parametrized_adder.exe bin/tb_phase1_enhanced.exe
 
 # =============================================================================
 # Built-in targets

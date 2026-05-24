@@ -25,26 +25,34 @@ case "$TEST_TARGET" in
     original)
         echo "Running ORIGINAL 4-bit Adder Testbench..."
         echo "======================================================================"
-        ./build/tb_adder
+        ./bin/tb_adder.exe
         ;;
     parametrized)
         echo "Running PARAMETRIZED Multi-Width Adder Testbench..."
         echo "======================================================================"
-        ./build/tb_parametrized_adder
+        ./bin/tb_parametrized_adder.exe
+        ;;
+    phase1)
+        echo "Running PHASE 1: ENHANCED TESTING..."
+        echo "======================================================================"
+        ./bin/tb_phase1_enhanced.exe
         ;;
     all)
         echo "Running ALL Testbenches..."
         echo "======================================================================"
         echo ""
         echo ">>> Original Adder Test"
-        ./build/tb_adder
+        ./bin/tb_adder.exe
         echo ""
         echo ">>> Parametrized Adder Test"
-        ./build/tb_parametrized_adder
+        ./bin/tb_parametrized_adder.exe
+        echo ""
+        echo ">>> Phase 1 Enhanced Testing"
+        ./bin/tb_phase1_enhanced.exe
         ;;
     *)
         echo "Invalid option: $TEST_TARGET"
-        echo "Usage: $0 [original|parametrized|all]"
+        echo "Usage: $0 [original|parametrized|phase1|all]"
         exit 1
         ;;
 esac

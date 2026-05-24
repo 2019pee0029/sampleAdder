@@ -60,4 +60,6 @@ set(CMAKE_MAKEFILE_PRODUCTS
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/tb_adder.dir/DependInfo.cmake"
+  "CMakeFiles/tb_parametrized_adder.dir/DependInfo.cmake"
+  "CMakeFiles/tb_phase1_enhanced.dir/DependInfo.cmake"
   )

@@ -129,6 +129,32 @@ tb_adder/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tb_adder.dir/build.make CMakeFiles/tb_adder.dir/build
 .PHONY : tb_adder/fast
 
+#=============================================================================
+# Target rules for targets named tb_parametrized_adder
+
+# Build rule for target.
+tb_parametrized_adder: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tb_parametrized_adder
+.PHONY : tb_parametrized_adder
+
+# fast build rule for target.
+tb_parametrized_adder/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tb_parametrized_adder.dir/build.make CMakeFiles/tb_parametrized_adder.dir/build
+.PHONY : tb_parametrized_adder/fast
+
+#=============================================================================
+# Target rules for targets named tb_phase1_enhanced
+
+# Build rule for target.
+tb_phase1_enhanced: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tb_phase1_enhanced
+.PHONY : tb_phase1_enhanced
+
+# fast build rule for target.
+tb_phase1_enhanced/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tb_phase1_enhanced.dir/build.make CMakeFiles/tb_phase1_enhanced.dir/build
+.PHONY : tb_phase1_enhanced/fast
+
 src/adder.obj: src/adder.cpp.obj
 .PHONY : src/adder.obj
 
@@ -177,6 +203,54 @@ testbench/tb_adder.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tb_adder.dir/build.make CMakeFiles/tb_adder.dir/testbench/tb_adder.cpp.s
 .PHONY : testbench/tb_adder.cpp.s
 
+testbench/tb_parametrized_adder.obj: testbench/tb_parametrized_adder.cpp.obj
+.PHONY : testbench/tb_parametrized_adder.obj
+
+# target to build an object file
+testbench/tb_parametrized_adder.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tb_parametrized_adder.dir/build.make CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.obj
+.PHONY : testbench/tb_parametrized_adder.cpp.obj
+
+testbench/tb_parametrized_adder.i: testbench/tb_parametrized_adder.cpp.i
+.PHONY : testbench/tb_parametrized_adder.i
+
+# target to preprocess a source file
+testbench/tb_parametrized_adder.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tb_parametrized_adder.dir/build.make CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.i
+.PHONY : testbench/tb_parametrized_adder.cpp.i
+
+testbench/tb_parametrized_adder.s: testbench/tb_parametrized_adder.cpp.s
+.PHONY : testbench/tb_parametrized_adder.s
+
+# target to generate assembly for a file
+testbench/tb_parametrized_adder.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tb_parametrized_adder.dir/build.make CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.s
+.PHONY : testbench/tb_parametrized_adder.cpp.s
+
+testbench/tb_phase1_enhanced.obj: testbench/tb_phase1_enhanced.cpp.obj
+.PHONY : testbench/tb_phase1_enhanced.obj
+
+# target to build an object file
+testbench/tb_phase1_enhanced.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tb_phase1_enhanced.dir/build.make CMakeFiles/tb_phase1_enhanced.dir/testbench/tb_phase1_enhanced.cpp.obj
+.PHONY : testbench/tb_phase1_enhanced.cpp.obj
+
+testbench/tb_phase1_enhanced.i: testbench/tb_phase1_enhanced.cpp.i
+.PHONY : testbench/tb_phase1_enhanced.i
+
+# target to preprocess a source file
+testbench/tb_phase1_enhanced.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tb_phase1_enhanced.dir/build.make CMakeFiles/tb_phase1_enhanced.dir/testbench/tb_phase1_enhanced.cpp.i
+.PHONY : testbench/tb_phase1_enhanced.cpp.i
+
+testbench/tb_phase1_enhanced.s: testbench/tb_phase1_enhanced.cpp.s
+.PHONY : testbench/tb_phase1_enhanced.s
+
+# target to generate assembly for a file
+testbench/tb_phase1_enhanced.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tb_phase1_enhanced.dir/build.make CMakeFiles/tb_phase1_enhanced.dir/testbench/tb_phase1_enhanced.cpp.s
+.PHONY : testbench/tb_phase1_enhanced.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -186,12 +260,20 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... tb_adder"
+	@echo "... tb_parametrized_adder"
+	@echo "... tb_phase1_enhanced"
 	@echo "... src/adder.obj"
 	@echo "... src/adder.i"
 	@echo "... src/adder.s"
 	@echo "... testbench/tb_adder.obj"
 	@echo "... testbench/tb_adder.i"
 	@echo "... testbench/tb_adder.s"
+	@echo "... testbench/tb_parametrized_adder.obj"
+	@echo "... testbench/tb_parametrized_adder.i"
+	@echo "... testbench/tb_parametrized_adder.s"
+	@echo "... testbench/tb_phase1_enhanced.obj"
+	@echo "... testbench/tb_phase1_enhanced.i"
+	@echo "... testbench/tb_phase1_enhanced.s"
 .PHONY : help
 
 
