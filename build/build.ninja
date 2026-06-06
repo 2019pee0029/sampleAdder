@@ -35,126 +35,6 @@ include CMakeFiles/rules.ninja
 # Logical path to working directory; prefix for absolute paths.
 
 cmake_ninja_workdir = C$:/msys64/home/AIJAZ/sampleAdder/build/
-# =============================================================================
-# Object build statements for EXECUTABLE target tb_adder
-
-
-#############################################
-# Order-only phony target for tb_adder
-
-build cmake_object_order_depends_target_tb_adder: phony || .
-
-build CMakeFiles/tb_adder.dir/testbench/tb_adder.cpp.obj: CXX_COMPILER__tb_adder_unscanned_ C$:/msys64/home/AIJAZ/sampleAdder/testbench/tb_adder.cpp || cmake_object_order_depends_target_tb_adder
-  DEP_FILE = CMakeFiles\tb_adder.dir\testbench\tb_adder.cpp.obj.d
-  INCLUDES = -IC:/msys64/home/AIJAZ/sampleAdder/include -IC:/msys64/usr/local/systemc/include
-  OBJECT_DIR = CMakeFiles\tb_adder.dir
-  OBJECT_FILE_DIR = CMakeFiles\tb_adder.dir\testbench
-  TARGET_COMPILE_PDB = CMakeFiles\tb_adder.dir\
-  TARGET_PDB = bin\tb_adder.pdb
-  TARGET_SUPPORT_DIR = CMakeFiles\tb_adder.dir
-
-build CMakeFiles/tb_adder.dir/src/adder.cpp.obj: CXX_COMPILER__tb_adder_unscanned_ C$:/msys64/home/AIJAZ/sampleAdder/src/adder.cpp || cmake_object_order_depends_target_tb_adder
-  DEP_FILE = CMakeFiles\tb_adder.dir\src\adder.cpp.obj.d
-  INCLUDES = -IC:/msys64/home/AIJAZ/sampleAdder/include -IC:/msys64/usr/local/systemc/include
-  OBJECT_DIR = CMakeFiles\tb_adder.dir
-  OBJECT_FILE_DIR = CMakeFiles\tb_adder.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\tb_adder.dir\
-  TARGET_PDB = bin\tb_adder.pdb
-  TARGET_SUPPORT_DIR = CMakeFiles\tb_adder.dir
-
-
-# =============================================================================
-# Link build statements for EXECUTABLE target tb_adder
-
-
-#############################################
-# Link the executable bin\tb_adder.exe
-
-build bin/tb_adder.exe: CXX_EXECUTABLE_LINKER__tb_adder_ CMakeFiles/tb_adder.dir/testbench/tb_adder.cpp.obj CMakeFiles/tb_adder.dir/src/adder.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
-  LINK_LIBRARIES = C:/msys64/usr/local/systemc/lib/libsystemc.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
-  OBJECT_DIR = CMakeFiles\tb_adder.dir
-  POST_BUILD = cd .
-  PRE_LINK = cd .
-  TARGET_COMPILE_PDB = CMakeFiles\tb_adder.dir\
-  TARGET_FILE = bin\tb_adder.exe
-  TARGET_IMPLIB = libtb_adder.dll.a
-  TARGET_PDB = bin\tb_adder.pdb
-  TARGET_SUPPORT_DIR = CMakeFiles\tb_adder.dir
-
-# =============================================================================
-# Object build statements for EXECUTABLE target tb_parametrized_adder
-
-
-#############################################
-# Order-only phony target for tb_parametrized_adder
-
-build cmake_object_order_depends_target_tb_parametrized_adder: phony || .
-
-build CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.obj: CXX_COMPILER__tb_parametrized_adder_unscanned_ C$:/msys64/home/AIJAZ/sampleAdder/testbench/tb_parametrized_adder.cpp || cmake_object_order_depends_target_tb_parametrized_adder
-  DEP_FILE = CMakeFiles\tb_parametrized_adder.dir\testbench\tb_parametrized_adder.cpp.obj.d
-  INCLUDES = -IC:/msys64/home/AIJAZ/sampleAdder/include -IC:/msys64/usr/local/systemc/include
-  OBJECT_DIR = CMakeFiles\tb_parametrized_adder.dir
-  OBJECT_FILE_DIR = CMakeFiles\tb_parametrized_adder.dir\testbench
-  TARGET_COMPILE_PDB = CMakeFiles\tb_parametrized_adder.dir\
-  TARGET_PDB = bin\tb_parametrized_adder.pdb
-  TARGET_SUPPORT_DIR = CMakeFiles\tb_parametrized_adder.dir
-
-
-# =============================================================================
-# Link build statements for EXECUTABLE target tb_parametrized_adder
-
-
-#############################################
-# Link the executable bin\tb_parametrized_adder.exe
-
-build bin/tb_parametrized_adder.exe: CXX_EXECUTABLE_LINKER__tb_parametrized_adder_ CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
-  LINK_LIBRARIES = C:/msys64/usr/local/systemc/lib/libsystemc.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
-  OBJECT_DIR = CMakeFiles\tb_parametrized_adder.dir
-  POST_BUILD = cd .
-  PRE_LINK = cd .
-  TARGET_COMPILE_PDB = CMakeFiles\tb_parametrized_adder.dir\
-  TARGET_FILE = bin\tb_parametrized_adder.exe
-  TARGET_IMPLIB = libtb_parametrized_adder.dll.a
-  TARGET_PDB = bin\tb_parametrized_adder.pdb
-  TARGET_SUPPORT_DIR = CMakeFiles\tb_parametrized_adder.dir
-
-# =============================================================================
-# Object build statements for EXECUTABLE target tb_phase1_enhanced
-
-
-#############################################
-# Order-only phony target for tb_phase1_enhanced
-
-build cmake_object_order_depends_target_tb_phase1_enhanced: phony || .
-
-build CMakeFiles/tb_phase1_enhanced.dir/testbench/tb_phase1_enhanced.cpp.obj: CXX_COMPILER__tb_phase1_enhanced_unscanned_ C$:/msys64/home/AIJAZ/sampleAdder/testbench/tb_phase1_enhanced.cpp || cmake_object_order_depends_target_tb_phase1_enhanced
-  DEP_FILE = CMakeFiles\tb_phase1_enhanced.dir\testbench\tb_phase1_enhanced.cpp.obj.d
-  INCLUDES = -IC:/msys64/home/AIJAZ/sampleAdder/include -IC:/msys64/usr/local/systemc/include
-  OBJECT_DIR = CMakeFiles\tb_phase1_enhanced.dir
-  OBJECT_FILE_DIR = CMakeFiles\tb_phase1_enhanced.dir\testbench
-  TARGET_COMPILE_PDB = CMakeFiles\tb_phase1_enhanced.dir\
-  TARGET_PDB = bin\tb_phase1_enhanced.pdb
-  TARGET_SUPPORT_DIR = CMakeFiles\tb_phase1_enhanced.dir
-
-
-# =============================================================================
-# Link build statements for EXECUTABLE target tb_phase1_enhanced
-
-
-#############################################
-# Link the executable bin\tb_phase1_enhanced.exe
-
-build bin/tb_phase1_enhanced.exe: CXX_EXECUTABLE_LINKER__tb_phase1_enhanced_ CMakeFiles/tb_phase1_enhanced.dir/testbench/tb_phase1_enhanced.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
-  LINK_LIBRARIES = C:/msys64/usr/local/systemc/lib/libsystemc.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
-  OBJECT_DIR = CMakeFiles\tb_phase1_enhanced.dir
-  POST_BUILD = cd .
-  PRE_LINK = cd .
-  TARGET_COMPILE_PDB = CMakeFiles\tb_phase1_enhanced.dir\
-  TARGET_FILE = bin\tb_phase1_enhanced.exe
-  TARGET_IMPLIB = libtb_phase1_enhanced.dll.a
-  TARGET_PDB = bin\tb_phase1_enhanced.pdb
-  TARGET_SUPPORT_DIR = CMakeFiles\tb_phase1_enhanced.dir
-
 
 #############################################
 # Utility command for edit_cache
@@ -179,6 +59,330 @@ build CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
 build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 # =============================================================================
+# Write statements declared in CMakeLists.txt:
+# C:/msys64/home/AIJAZ/sampleAdder/CMakeLists.txt
+# =============================================================================
+
+# =============================================================================
+# Object build statements for EXECUTABLE target tb_adder
+
+
+#############################################
+# Order-only phony target for tb_adder
+
+build cmake_object_order_depends_target_tb_adder: phony || .
+
+build sample_adder_core/CMakeFiles/tb_adder.dir/testbench/tb_adder.cpp.obj: CXX_COMPILER__tb_adder_unscanned_ C$:/msys64/home/AIJAZ/sampleAdder/sample_adder_core/testbench/tb_adder.cpp || cmake_object_order_depends_target_tb_adder
+  DEP_FILE = sample_adder_core\CMakeFiles\tb_adder.dir\testbench\tb_adder.cpp.obj.d
+  INCLUDES = -IC:/msys64/home/AIJAZ/sampleAdder/sample_adder_core/include -IC:/msys64/usr/local/systemc/include
+  OBJECT_DIR = sample_adder_core\CMakeFiles\tb_adder.dir
+  OBJECT_FILE_DIR = sample_adder_core\CMakeFiles\tb_adder.dir\testbench
+  TARGET_COMPILE_PDB = sample_adder_core\CMakeFiles\tb_adder.dir\
+  TARGET_PDB = bin\tb_adder.pdb
+  TARGET_SUPPORT_DIR = sample_adder_core\CMakeFiles\tb_adder.dir
+
+build sample_adder_core/CMakeFiles/tb_adder.dir/src/adder.cpp.obj: CXX_COMPILER__tb_adder_unscanned_ C$:/msys64/home/AIJAZ/sampleAdder/sample_adder_core/src/adder.cpp || cmake_object_order_depends_target_tb_adder
+  DEP_FILE = sample_adder_core\CMakeFiles\tb_adder.dir\src\adder.cpp.obj.d
+  INCLUDES = -IC:/msys64/home/AIJAZ/sampleAdder/sample_adder_core/include -IC:/msys64/usr/local/systemc/include
+  OBJECT_DIR = sample_adder_core\CMakeFiles\tb_adder.dir
+  OBJECT_FILE_DIR = sample_adder_core\CMakeFiles\tb_adder.dir\src
+  TARGET_COMPILE_PDB = sample_adder_core\CMakeFiles\tb_adder.dir\
+  TARGET_PDB = bin\tb_adder.pdb
+  TARGET_SUPPORT_DIR = sample_adder_core\CMakeFiles\tb_adder.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target tb_adder
+
+
+#############################################
+# Link the executable bin\tb_adder.exe
+
+build bin/tb_adder.exe: CXX_EXECUTABLE_LINKER__tb_adder_ sample_adder_core/CMakeFiles/tb_adder.dir/testbench/tb_adder.cpp.obj sample_adder_core/CMakeFiles/tb_adder.dir/src/adder.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
+  LINK_LIBRARIES = C:/msys64/usr/local/systemc/lib/libsystemc.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = sample_adder_core\CMakeFiles\tb_adder.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = sample_adder_core\CMakeFiles\tb_adder.dir\
+  TARGET_FILE = bin\tb_adder.exe
+  TARGET_IMPLIB = sample_adder_core\libtb_adder.dll.a
+  TARGET_PDB = bin\tb_adder.pdb
+  TARGET_SUPPORT_DIR = sample_adder_core\CMakeFiles\tb_adder.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target tb_parametrized_adder
+
+
+#############################################
+# Order-only phony target for tb_parametrized_adder
+
+build cmake_object_order_depends_target_tb_parametrized_adder: phony || .
+
+build sample_adder_core/CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.obj: CXX_COMPILER__tb_parametrized_adder_unscanned_ C$:/msys64/home/AIJAZ/sampleAdder/sample_adder_core/testbench/tb_parametrized_adder.cpp || cmake_object_order_depends_target_tb_parametrized_adder
+  DEP_FILE = sample_adder_core\CMakeFiles\tb_parametrized_adder.dir\testbench\tb_parametrized_adder.cpp.obj.d
+  INCLUDES = -IC:/msys64/home/AIJAZ/sampleAdder/sample_adder_core/include -IC:/msys64/usr/local/systemc/include
+  OBJECT_DIR = sample_adder_core\CMakeFiles\tb_parametrized_adder.dir
+  OBJECT_FILE_DIR = sample_adder_core\CMakeFiles\tb_parametrized_adder.dir\testbench
+  TARGET_COMPILE_PDB = sample_adder_core\CMakeFiles\tb_parametrized_adder.dir\
+  TARGET_PDB = bin\tb_parametrized_adder.pdb
+  TARGET_SUPPORT_DIR = sample_adder_core\CMakeFiles\tb_parametrized_adder.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target tb_parametrized_adder
+
+
+#############################################
+# Link the executable bin\tb_parametrized_adder.exe
+
+build bin/tb_parametrized_adder.exe: CXX_EXECUTABLE_LINKER__tb_parametrized_adder_ sample_adder_core/CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
+  LINK_LIBRARIES = C:/msys64/usr/local/systemc/lib/libsystemc.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = sample_adder_core\CMakeFiles\tb_parametrized_adder.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = sample_adder_core\CMakeFiles\tb_parametrized_adder.dir\
+  TARGET_FILE = bin\tb_parametrized_adder.exe
+  TARGET_IMPLIB = sample_adder_core\libtb_parametrized_adder.dll.a
+  TARGET_PDB = bin\tb_parametrized_adder.pdb
+  TARGET_SUPPORT_DIR = sample_adder_core\CMakeFiles\tb_parametrized_adder.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target tb_phase1_enhanced
+
+
+#############################################
+# Order-only phony target for tb_phase1_enhanced
+
+build cmake_object_order_depends_target_tb_phase1_enhanced: phony || .
+
+build sample_adder_core/CMakeFiles/tb_phase1_enhanced.dir/testbench/tb_phase1_enhanced.cpp.obj: CXX_COMPILER__tb_phase1_enhanced_unscanned_ C$:/msys64/home/AIJAZ/sampleAdder/sample_adder_core/testbench/tb_phase1_enhanced.cpp || cmake_object_order_depends_target_tb_phase1_enhanced
+  DEP_FILE = sample_adder_core\CMakeFiles\tb_phase1_enhanced.dir\testbench\tb_phase1_enhanced.cpp.obj.d
+  INCLUDES = -IC:/msys64/home/AIJAZ/sampleAdder/sample_adder_core/include -IC:/msys64/usr/local/systemc/include
+  OBJECT_DIR = sample_adder_core\CMakeFiles\tb_phase1_enhanced.dir
+  OBJECT_FILE_DIR = sample_adder_core\CMakeFiles\tb_phase1_enhanced.dir\testbench
+  TARGET_COMPILE_PDB = sample_adder_core\CMakeFiles\tb_phase1_enhanced.dir\
+  TARGET_PDB = bin\tb_phase1_enhanced.pdb
+  TARGET_SUPPORT_DIR = sample_adder_core\CMakeFiles\tb_phase1_enhanced.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target tb_phase1_enhanced
+
+
+#############################################
+# Link the executable bin\tb_phase1_enhanced.exe
+
+build bin/tb_phase1_enhanced.exe: CXX_EXECUTABLE_LINKER__tb_phase1_enhanced_ sample_adder_core/CMakeFiles/tb_phase1_enhanced.dir/testbench/tb_phase1_enhanced.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
+  LINK_LIBRARIES = C:/msys64/usr/local/systemc/lib/libsystemc.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = sample_adder_core\CMakeFiles\tb_phase1_enhanced.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = sample_adder_core\CMakeFiles\tb_phase1_enhanced.dir\
+  TARGET_FILE = bin\tb_phase1_enhanced.exe
+  TARGET_IMPLIB = sample_adder_core\libtb_phase1_enhanced.dll.a
+  TARGET_PDB = bin\tb_phase1_enhanced.pdb
+  TARGET_SUPPORT_DIR = sample_adder_core\CMakeFiles\tb_phase1_enhanced.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target tb_phase2_saturating_adder
+
+
+#############################################
+# Order-only phony target for tb_phase2_saturating_adder
+
+build cmake_object_order_depends_target_tb_phase2_saturating_adder: phony || .
+
+build sample_adder_core/CMakeFiles/tb_phase2_saturating_adder.dir/testbench/tb_phase2_saturating_adder.cpp.obj: CXX_COMPILER__tb_phase2_saturating_adder_unscanned_ C$:/msys64/home/AIJAZ/sampleAdder/sample_adder_core/testbench/tb_phase2_saturating_adder.cpp || cmake_object_order_depends_target_tb_phase2_saturating_adder
+  DEP_FILE = sample_adder_core\CMakeFiles\tb_phase2_saturating_adder.dir\testbench\tb_phase2_saturating_adder.cpp.obj.d
+  INCLUDES = -IC:/msys64/home/AIJAZ/sampleAdder/sample_adder_core/include -IC:/msys64/usr/local/systemc/include
+  OBJECT_DIR = sample_adder_core\CMakeFiles\tb_phase2_saturating_adder.dir
+  OBJECT_FILE_DIR = sample_adder_core\CMakeFiles\tb_phase2_saturating_adder.dir\testbench
+  TARGET_COMPILE_PDB = sample_adder_core\CMakeFiles\tb_phase2_saturating_adder.dir\
+  TARGET_PDB = bin\tb_phase2_saturating_adder.pdb
+  TARGET_SUPPORT_DIR = sample_adder_core\CMakeFiles\tb_phase2_saturating_adder.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target tb_phase2_saturating_adder
+
+
+#############################################
+# Link the executable bin\tb_phase2_saturating_adder.exe
+
+build bin/tb_phase2_saturating_adder.exe: CXX_EXECUTABLE_LINKER__tb_phase2_saturating_adder_ sample_adder_core/CMakeFiles/tb_phase2_saturating_adder.dir/testbench/tb_phase2_saturating_adder.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
+  LINK_LIBRARIES = C:/msys64/usr/local/systemc/lib/libsystemc.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = sample_adder_core\CMakeFiles\tb_phase2_saturating_adder.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = sample_adder_core\CMakeFiles\tb_phase2_saturating_adder.dir\
+  TARGET_FILE = bin\tb_phase2_saturating_adder.exe
+  TARGET_IMPLIB = sample_adder_core\libtb_phase2_saturating_adder.dll.a
+  TARGET_PDB = bin\tb_phase2_saturating_adder.pdb
+  TARGET_SUPPORT_DIR = sample_adder_core\CMakeFiles\tb_phase2_saturating_adder.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target tb_phase3_multiplier
+
+
+#############################################
+# Order-only phony target for tb_phase3_multiplier
+
+build cmake_object_order_depends_target_tb_phase3_multiplier: phony || .
+
+build sample_adder_core/CMakeFiles/tb_phase3_multiplier.dir/testbench/tb_phase3_multiplier.cpp.obj: CXX_COMPILER__tb_phase3_multiplier_unscanned_ C$:/msys64/home/AIJAZ/sampleAdder/sample_adder_core/testbench/tb_phase3_multiplier.cpp || cmake_object_order_depends_target_tb_phase3_multiplier
+  DEP_FILE = sample_adder_core\CMakeFiles\tb_phase3_multiplier.dir\testbench\tb_phase3_multiplier.cpp.obj.d
+  INCLUDES = -IC:/msys64/home/AIJAZ/sampleAdder/sample_adder_core/include -IC:/msys64/usr/local/systemc/include
+  OBJECT_DIR = sample_adder_core\CMakeFiles\tb_phase3_multiplier.dir
+  OBJECT_FILE_DIR = sample_adder_core\CMakeFiles\tb_phase3_multiplier.dir\testbench
+  TARGET_COMPILE_PDB = sample_adder_core\CMakeFiles\tb_phase3_multiplier.dir\
+  TARGET_PDB = bin\tb_phase3_multiplier.pdb
+  TARGET_SUPPORT_DIR = sample_adder_core\CMakeFiles\tb_phase3_multiplier.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target tb_phase3_multiplier
+
+
+#############################################
+# Link the executable bin\tb_phase3_multiplier.exe
+
+build bin/tb_phase3_multiplier.exe: CXX_EXECUTABLE_LINKER__tb_phase3_multiplier_ sample_adder_core/CMakeFiles/tb_phase3_multiplier.dir/testbench/tb_phase3_multiplier.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
+  LINK_LIBRARIES = C:/msys64/usr/local/systemc/lib/libsystemc.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = sample_adder_core\CMakeFiles\tb_phase3_multiplier.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = sample_adder_core\CMakeFiles\tb_phase3_multiplier.dir\
+  TARGET_FILE = bin\tb_phase3_multiplier.exe
+  TARGET_IMPLIB = sample_adder_core\libtb_phase3_multiplier.dll.a
+  TARGET_PDB = bin\tb_phase3_multiplier.pdb
+  TARGET_SUPPORT_DIR = sample_adder_core\CMakeFiles\tb_phase3_multiplier.dir
+
+
+#############################################
+# Utility command for edit_cache
+
+build sample_adder_core/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\msys64\home\AIJAZ\sampleAdder\build\sample_adder_core && C:\msys64\mingw64\bin\cmake.exe -E echo "No interactive CMake dialog available.""
+  DESC = No interactive CMake dialog available...
+  restat = 1
+
+build sample_adder_core/edit_cache: phony sample_adder_core/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build sample_adder_core/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\msys64\home\AIJAZ\sampleAdder\build\sample_adder_core && C:\msys64\mingw64\bin\cmake.exe --regenerate-during-build -SC:\msys64\home\AIJAZ\sampleAdder -BC:\msys64\home\AIJAZ\sampleAdder\build"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build sample_adder_core/rebuild_cache: phony sample_adder_core/CMakeFiles/rebuild_cache.util
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# C:/msys64/home/AIJAZ/sampleAdder/CMakeLists.txt
+# =============================================================================
+
+# =============================================================================
+# Object build statements for EXECUTABLE target tb_phase4_mac
+
+
+#############################################
+# Order-only phony target for tb_phase4_mac
+
+build cmake_object_order_depends_target_tb_phase4_mac: phony || .
+
+build alu_module/CMakeFiles/tb_phase4_mac.dir/testbench/tb_phase4_mac.cpp.obj: CXX_COMPILER__tb_phase4_mac_unscanned_ C$:/msys64/home/AIJAZ/sampleAdder/alu_module/testbench/tb_phase4_mac.cpp || cmake_object_order_depends_target_tb_phase4_mac
+  DEP_FILE = alu_module\CMakeFiles\tb_phase4_mac.dir\testbench\tb_phase4_mac.cpp.obj.d
+  INCLUDES = -IC:/msys64/home/AIJAZ/sampleAdder/alu_module/include -IC:/msys64/usr/local/systemc/include
+  OBJECT_DIR = alu_module\CMakeFiles\tb_phase4_mac.dir
+  OBJECT_FILE_DIR = alu_module\CMakeFiles\tb_phase4_mac.dir\testbench
+  TARGET_COMPILE_PDB = alu_module\CMakeFiles\tb_phase4_mac.dir\
+  TARGET_PDB = bin\tb_phase4_mac.pdb
+  TARGET_SUPPORT_DIR = alu_module\CMakeFiles\tb_phase4_mac.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target tb_phase4_mac
+
+
+#############################################
+# Link the executable bin\tb_phase4_mac.exe
+
+build bin/tb_phase4_mac.exe: CXX_EXECUTABLE_LINKER__tb_phase4_mac_ alu_module/CMakeFiles/tb_phase4_mac.dir/testbench/tb_phase4_mac.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
+  LINK_LIBRARIES = C:/msys64/usr/local/systemc/lib/libsystemc.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = alu_module\CMakeFiles\tb_phase4_mac.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = alu_module\CMakeFiles\tb_phase4_mac.dir\
+  TARGET_FILE = bin\tb_phase4_mac.exe
+  TARGET_IMPLIB = alu_module\libtb_phase4_mac.dll.a
+  TARGET_PDB = bin\tb_phase4_mac.pdb
+  TARGET_SUPPORT_DIR = alu_module\CMakeFiles\tb_phase4_mac.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target tb_phase5_alu
+
+
+#############################################
+# Order-only phony target for tb_phase5_alu
+
+build cmake_object_order_depends_target_tb_phase5_alu: phony || .
+
+build alu_module/CMakeFiles/tb_phase5_alu.dir/testbench/tb_phase5_alu.cpp.obj: CXX_COMPILER__tb_phase5_alu_unscanned_ C$:/msys64/home/AIJAZ/sampleAdder/alu_module/testbench/tb_phase5_alu.cpp || cmake_object_order_depends_target_tb_phase5_alu
+  DEP_FILE = alu_module\CMakeFiles\tb_phase5_alu.dir\testbench\tb_phase5_alu.cpp.obj.d
+  INCLUDES = -IC:/msys64/home/AIJAZ/sampleAdder/alu_module/include -IC:/msys64/usr/local/systemc/include
+  OBJECT_DIR = alu_module\CMakeFiles\tb_phase5_alu.dir
+  OBJECT_FILE_DIR = alu_module\CMakeFiles\tb_phase5_alu.dir\testbench
+  TARGET_COMPILE_PDB = alu_module\CMakeFiles\tb_phase5_alu.dir\
+  TARGET_PDB = bin\tb_phase5_alu.pdb
+  TARGET_SUPPORT_DIR = alu_module\CMakeFiles\tb_phase5_alu.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target tb_phase5_alu
+
+
+#############################################
+# Link the executable bin\tb_phase5_alu.exe
+
+build bin/tb_phase5_alu.exe: CXX_EXECUTABLE_LINKER__tb_phase5_alu_ alu_module/CMakeFiles/tb_phase5_alu.dir/testbench/tb_phase5_alu.cpp.obj | C$:/msys64/usr/local/systemc/lib/libsystemc.a
+  LINK_LIBRARIES = C:/msys64/usr/local/systemc/lib/libsystemc.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = alu_module\CMakeFiles\tb_phase5_alu.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = alu_module\CMakeFiles\tb_phase5_alu.dir\
+  TARGET_FILE = bin\tb_phase5_alu.exe
+  TARGET_IMPLIB = alu_module\libtb_phase5_alu.dll.a
+  TARGET_PDB = bin\tb_phase5_alu.pdb
+  TARGET_SUPPORT_DIR = alu_module\CMakeFiles\tb_phase5_alu.dir
+
+
+#############################################
+# Utility command for edit_cache
+
+build alu_module/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\msys64\home\AIJAZ\sampleAdder\build\alu_module && C:\msys64\mingw64\bin\cmake.exe -E echo "No interactive CMake dialog available.""
+  DESC = No interactive CMake dialog available...
+  restat = 1
+
+build alu_module/edit_cache: phony alu_module/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build alu_module/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\msys64\home\AIJAZ\sampleAdder\build\alu_module && C:\msys64\mingw64\bin\cmake.exe --regenerate-during-build -SC:\msys64\home\AIJAZ\sampleAdder -BC:\msys64\home\AIJAZ\sampleAdder\build"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build alu_module/rebuild_cache: phony alu_module/CMakeFiles/rebuild_cache.util
+
+# =============================================================================
 # Target aliases.
 
 build tb_adder: phony bin/tb_adder.exe
@@ -193,6 +397,22 @@ build tb_phase1_enhanced: phony bin/tb_phase1_enhanced.exe
 
 build tb_phase1_enhanced.exe: phony bin/tb_phase1_enhanced.exe
 
+build tb_phase2_saturating_adder: phony bin/tb_phase2_saturating_adder.exe
+
+build tb_phase2_saturating_adder.exe: phony bin/tb_phase2_saturating_adder.exe
+
+build tb_phase3_multiplier: phony bin/tb_phase3_multiplier.exe
+
+build tb_phase3_multiplier.exe: phony bin/tb_phase3_multiplier.exe
+
+build tb_phase4_mac: phony bin/tb_phase4_mac.exe
+
+build tb_phase4_mac.exe: phony bin/tb_phase4_mac.exe
+
+build tb_phase5_alu: phony bin/tb_phase5_alu.exe
+
+build tb_phase5_alu.exe: phony bin/tb_phase5_alu.exe
+
 # =============================================================================
 # Folder targets.
 
@@ -201,7 +421,21 @@ build tb_phase1_enhanced.exe: phony bin/tb_phase1_enhanced.exe
 #############################################
 # Folder: C:/msys64/home/AIJAZ/sampleAdder/build
 
-build all: phony bin/tb_adder.exe bin/tb_parametrized_adder.exe bin/tb_phase1_enhanced.exe
+build all: phony sample_adder_core/all alu_module/all
+
+# =============================================================================
+
+#############################################
+# Folder: C:/msys64/home/AIJAZ/sampleAdder/build/alu_module
+
+build alu_module/all: phony bin/tb_phase4_mac.exe bin/tb_phase5_alu.exe
+
+# =============================================================================
+
+#############################################
+# Folder: C:/msys64/home/AIJAZ/sampleAdder/build/sample_adder_core
+
+build sample_adder_core/all: phony bin/tb_adder.exe bin/tb_parametrized_adder.exe bin/tb_phase1_enhanced.exe bin/tb_phase2_saturating_adder.exe bin/tb_phase3_multiplier.exe
 
 # =============================================================================
 # Built-in targets
@@ -210,14 +444,14 @@ build all: phony bin/tb_adder.exe bin/tb_parametrized_adder.exe bin/tb_phase1_en
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja C$:/msys64/home/AIJAZ/sampleAdder/build/cmake_install.cmake: RERUN_CMAKE | C$:/msys64/home/AIJAZ/sampleAdder/CMakeLists.txt C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompilerABI.c C$:/msys64/mingw64/share/cmake/Modules/CMakeCInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompilerABI.cpp C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCompilerIdDetection.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerId.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineRCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeFindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeNinjaFindMake.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeRCCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeRCInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystem.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCompilerCommon.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestRCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Bruce-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX-CXXImportStd.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SDCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/FeatureTesting.cmake C$:/msys64/mingw64/share/cmake/Modules/Linker/GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Linker/GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Linker/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/Windows-GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-Determine-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-Initialize.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-windres.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/4.2.2/CMakeCCompiler.cmake CMakeFiles/4.2.2/CMakeCXXCompiler.cmake CMakeFiles/4.2.2/CMakeRCCompiler.cmake CMakeFiles/4.2.2/CMakeSystem.cmake
+build build.ninja C$:/msys64/home/AIJAZ/sampleAdder/build/cmake_install.cmake C$:/msys64/home/AIJAZ/sampleAdder/build/sample_adder_core/cmake_install.cmake C$:/msys64/home/AIJAZ/sampleAdder/build/alu_module/cmake_install.cmake: RERUN_CMAKE | C$:/msys64/home/AIJAZ/sampleAdder/CMakeLists.txt C$:/msys64/home/AIJAZ/sampleAdder/alu_module/CMakeLists.txt C$:/msys64/home/AIJAZ/sampleAdder/sample_adder_core/CMakeLists.txt C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompilerABI.c C$:/msys64/mingw64/share/cmake/Modules/CMakeCInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompilerABI.cpp C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCompilerIdDetection.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerId.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineRCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeFindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeNinjaFindMake.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeRCCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeRCInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystem.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCompilerCommon.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestRCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Bruce-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX-CXXImportStd.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SDCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/FeatureTesting.cmake C$:/msys64/mingw64/share/cmake/Modules/Linker/GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Linker/GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Linker/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/Windows-GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-Determine-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-Initialize.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-windres.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/4.2.2/CMakeCCompiler.cmake CMakeFiles/4.2.2/CMakeCXXCompiler.cmake CMakeFiles/4.2.2/CMakeRCCompiler.cmake CMakeFiles/4.2.2/CMakeSystem.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build C$:/msys64/home/AIJAZ/sampleAdder/CMakeLists.txt C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompilerABI.c C$:/msys64/mingw64/share/cmake/Modules/CMakeCInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompilerABI.cpp C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCompilerIdDetection.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerId.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineRCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeFindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeNinjaFindMake.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeRCCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeRCInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystem.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCompilerCommon.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestRCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Bruce-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX-CXXImportStd.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SDCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/FeatureTesting.cmake C$:/msys64/mingw64/share/cmake/Modules/Linker/GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Linker/GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Linker/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/Windows-GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-Determine-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-Initialize.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-windres.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/4.2.2/CMakeCCompiler.cmake CMakeFiles/4.2.2/CMakeCXXCompiler.cmake CMakeFiles/4.2.2/CMakeRCCompiler.cmake CMakeFiles/4.2.2/CMakeSystem.cmake: phony
+build C$:/msys64/home/AIJAZ/sampleAdder/CMakeLists.txt C$:/msys64/home/AIJAZ/sampleAdder/alu_module/CMakeLists.txt C$:/msys64/home/AIJAZ/sampleAdder/sample_adder_core/CMakeLists.txt C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompilerABI.c C$:/msys64/mingw64/share/cmake/Modules/CMakeCInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompilerABI.cpp C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCompilerIdDetection.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerId.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineRCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeFindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeNinjaFindMake.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeRCCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeRCInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystem.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCompilerCommon.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestRCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Bruce-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX-CXXImportStd.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SDCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/FeatureTesting.cmake C$:/msys64/mingw64/share/cmake/Modules/Linker/GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Linker/GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Linker/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Linker/Windows-GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-Determine-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-Initialize.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows-windres.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Windows.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/4.2.2/CMakeCCompiler.cmake CMakeFiles/4.2.2/CMakeCXXCompiler.cmake CMakeFiles/4.2.2/CMakeRCCompiler.cmake CMakeFiles/4.2.2/CMakeSystem.cmake: phony
 
 
 #############################################

@@ -14,6 +14,15 @@
 # EXTERNAL cache entries
 ########################
 
+//Value Computed by CMake
+ALUModule_BINARY_DIR:STATIC=C:/msys64/home/AIJAZ/sampleAdder/build/alu_module
+
+//Value Computed by CMake
+ALUModule_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+ALUModule_SOURCE_DIR:STATIC=C:/msys64/home/AIJAZ/sampleAdder/alu_module
+
 //Path to a program.
 CMAKE_ADDR2LINE:FILEPATH=C:/msys64/mingw64/bin/addr2line.exe
 
@@ -249,6 +258,15 @@ CMAKE_TAPI:FILEPATH=CMAKE_TAPI-NOTFOUND
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 
 //Value Computed by CMake
+SampleAdderCore_BINARY_DIR:STATIC=C:/msys64/home/AIJAZ/sampleAdder/build/sample_adder_core
+
+//Value Computed by CMake
+SampleAdderCore_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+SampleAdderCore_SOURCE_DIR:STATIC=C:/msys64/home/AIJAZ/sampleAdder/sample_adder_core
+
+//Value Computed by CMake
 SystemC_HLS_Project_BINARY_DIR:STATIC=C:/msys64/home/AIJAZ/sampleAdder/build
 
 //Value Computed by CMake
@@ -366,7 +384,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=1
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=3
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP

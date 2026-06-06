@@ -1,0 +1,37 @@
+# Build directories
+build/
+bin/
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# CMake
+*.cmake
+CMakeLists.txt.user
+*.pro.user
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# SystemC outputs
+systemc.log
+*.vcd
+*.wdb
+
+# Temporary files
+*.tmp
+*.bak
+*.orig

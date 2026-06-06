@@ -1,8 +1,16 @@
 # ninja log v7
-25	3039	8013025622985072	CMakeFiles/tb_adder.dir/src/adder.cpp.obj	1447ecf3851fa006
-18	3737	8013025622919197	CMakeFiles/tb_adder.dir/testbench/tb_adder.cpp.obj	939aafd98b0e0f57
-3738	4176	8013025660045060	bin/tb_adder.exe	1c01b54299126d61
-39	4358	8013025623148724	CMakeFiles/tb_phase1_enhanced.dir/testbench/tb_phase1_enhanced.cpp.obj	1b5014d01e6001ea
-4359	4680	8013025666258343	bin/tb_phase1_enhanced.exe	9b7424334ba87915
-31	4792	8013025623048919	CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.obj	47651aac24289108
-4793	5101	8013025670672122	bin/tb_parametrized_adder.exe	23af7f0aedf62f18
+12	3565	8024581148789799	sample_adder_core/CMakeFiles/tb_adder.dir/src/adder.cpp.obj	e1993b8d7074a7bc
+7	4721	8024581148739603	sample_adder_core/CMakeFiles/tb_adder.dir/testbench/tb_adder.cpp.obj	aa6cd79e4ae0b085
+23	5315	8024581148905372	sample_adder_core/CMakeFiles/tb_phase1_enhanced.dir/testbench/tb_phase1_enhanced.cpp.obj	9b01da17457d54cb
+17	6276	8024581148834103	sample_adder_core/CMakeFiles/tb_parametrized_adder.dir/testbench/tb_parametrized_adder.cpp.obj	1a944292cb4d1c29
+3576	9483	8024581184434144	sample_adder_core/CMakeFiles/tb_phase2_saturating_adder.dir/testbench/tb_phase2_saturating_adder.cpp.obj	75a1843c3245c03f
+4722	10060	8024581195895028	sample_adder_core/CMakeFiles/tb_phase3_multiplier.dir/testbench/tb_phase3_multiplier.cpp.obj	e9b3f3c02f11a133
+9523	10090	8024581243922391	bin/tb_adder.exe	352793ec805a9b96
+10090	10731	8024581249588118	bin/tb_phase1_enhanced.exe	dcdebacf5e07da3c
+10060	10752	8024581249294873	bin/tb_parametrized_adder.exe	e1151da5b30eeac8
+5316	11234	8024581201846128	alu_module/CMakeFiles/tb_phase4_mac.dir/testbench/tb_phase4_mac.cpp.obj	67c194371b0f3930
+10731	11360	8024581255997323	bin/tb_phase2_saturating_adder.exe	1fb17dc0ff5ae51d
+10752	11369	8024581256207829	bin/tb_phase3_multiplier.exe	890e2dac2304bdf8
+11235	11757	8024581261037337	bin/tb_phase4_mac.exe	111c8bf886c3fb60
+6276	12666	8024581211443435	alu_module/CMakeFiles/tb_phase5_alu.dir/testbench/tb_phase5_alu.cpp.obj	7e2dcc0b495aa47e
+12666	13161	8024581275353653	bin/tb_phase5_alu.exe	6970049229cf60b4

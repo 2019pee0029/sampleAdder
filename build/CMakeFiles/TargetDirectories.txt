@@ -1,5 +1,13 @@
-C:/msys64/home/AIJAZ/sampleAdder/build/CMakeFiles/tb_adder.dir
-C:/msys64/home/AIJAZ/sampleAdder/build/CMakeFiles/tb_parametrized_adder.dir
-C:/msys64/home/AIJAZ/sampleAdder/build/CMakeFiles/tb_phase1_enhanced.dir
 C:/msys64/home/AIJAZ/sampleAdder/build/CMakeFiles/edit_cache.dir
 C:/msys64/home/AIJAZ/sampleAdder/build/CMakeFiles/rebuild_cache.dir
+C:/msys64/home/AIJAZ/sampleAdder/build/sample_adder_core/CMakeFiles/tb_adder.dir
+C:/msys64/home/AIJAZ/sampleAdder/build/sample_adder_core/CMakeFiles/tb_parametrized_adder.dir
+C:/msys64/home/AIJAZ/sampleAdder/build/sample_adder_core/CMakeFiles/tb_phase1_enhanced.dir
+C:/msys64/home/AIJAZ/sampleAdder/build/sample_adder_core/CMakeFiles/tb_phase2_saturating_adder.dir
+C:/msys64/home/AIJAZ/sampleAdder/build/sample_adder_core/CMakeFiles/tb_phase3_multiplier.dir
+C:/msys64/home/AIJAZ/sampleAdder/build/sample_adder_core/CMakeFiles/edit_cache.dir
+C:/msys64/home/AIJAZ/sampleAdder/build/sample_adder_core/CMakeFiles/rebuild_cache.dir
+C:/msys64/home/AIJAZ/sampleAdder/build/alu_module/CMakeFiles/tb_phase4_mac.dir
+C:/msys64/home/AIJAZ/sampleAdder/build/alu_module/CMakeFiles/tb_phase5_alu.dir
+C:/msys64/home/AIJAZ/sampleAdder/build/alu_module/CMakeFiles/edit_cache.dir
+C:/msys64/home/AIJAZ/sampleAdder/build/alu_module/CMakeFiles/rebuild_cache.dir

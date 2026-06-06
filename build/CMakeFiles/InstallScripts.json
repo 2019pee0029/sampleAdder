@@ -1,7 +1,9 @@
 {
 	"InstallScripts" : 
 	[
-		"C:/msys64/home/AIJAZ/sampleAdder/build/cmake_install.cmake"
+		"C:/msys64/home/AIJAZ/sampleAdder/build/cmake_install.cmake",
+		"C:/msys64/home/AIJAZ/sampleAdder/build/sample_adder_core/cmake_install.cmake",
+		"C:/msys64/home/AIJAZ/sampleAdder/build/alu_module/cmake_install.cmake"
 	],
 	"Parallel" : false
 }
